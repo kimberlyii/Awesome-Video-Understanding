@@ -298,6 +298,7 @@ Selected resources:
 - **StreamingBench** — Measures perception, memory, and reasoning over streaming video. [📄](https://arxiv.org/abs/2411.03628) [💻](https://github.com/THUNLP-MT/StreamingBench)
 - **OVO-Bench** — Evaluates online video understanding under temporal constraints. [📄](https://arxiv.org/search/?query=OVO-Bench&searchtype=all)
 - **MotionBench** — Tests whether models truly perceive motion rather than rely on static cues. [📄](https://arxiv.org/search/?query=MotionBench&searchtype=all)
+- **IVG-Bench** — Evaluates visual assistants through closed-loop, multi-turn interaction with simulated human users in cooking, household, and mobile-UI environments. [📄](https://arxiv.org/abs/2611.08286) [💻](https://github.com/SalesforceAIResearch/Interactive-Visual-Gym)
 
 ## 🔭 Challenges and frontiers
 
