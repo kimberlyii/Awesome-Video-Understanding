@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="396" viewBox="0 0 1440 396" role="img" aria-labelledby="title desc">
+  <title id="title">Awesome Video Understanding</title>
+  <desc id="desc">Three frames capture a basketball falling, touching the court and rising again.</desc>
+  <defs>
+    <pattern id="mesh" width="16" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 0 16 20M16 0 0 20" stroke="#98c5ff" stroke-width="1" fill="none"/>
+    </pattern>
+    <g id="court">
+      <rect width="198" height="294" fill="#b9ddff"/>
+      <path fill="#edf7ff" d="M0 156h36v-21h13v-5h14v5h8v46h20v-24h17v14h12v-26h22v-17h6v-8h2v8h10v41h38v70H0Z"/>
+      <path fill="#6ba4fa" d="M0 180h25v-14h20v28h29v-23h26v17h16v-11h10v-9h14v22h18v-36h30v10h10v65H0Z"/>
+      <rect y="147" width="198" height="83" fill="url(#mesh)"/>
+      <path d="M0 147h198M28 147v83m142 0v-83" fill="none" stroke="#2854a6" stroke-width="3"/>
+      <path fill="#204aca" d="M0 222h198v72H0z"/>
+      <path fill="none" stroke="#fff" stroke-width="3" d="M0 246h198M0 281q85-44 198-18"/>
+    </g>
+    <g id="ball" stroke="#471d19" stroke-width="3.4" fill="none">
+      <circle r="42" fill="#ff6028"/>
+      <path d="M-42 0h84M0-42Q-15 0 0 42M-29-30Q-3-1-29 30M28-31Q-7 0 28 31"/>
+    </g>
+  </defs>
+  <rect width="1440" height="396" fill="#f8f6ee"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#101b36">
+    <g transform="translate(55 50)">
+      <path fill="#204aca" d="M0 0v30l24-15zM27 0v30l24-15z"/>
+      <text x="68" y="23" font-size="21" font-weight="700" letter-spacing="3" fill="#204aca">VIDEO-LLM RESEARCH GUIDE</text>
+    </g>
+    <g font-size="90" font-weight="bold" letter-spacing="-4">
+      <text x="48" y="181">Awesome Video</text>
+      <text x="48" y="269">Understanding</text>
+    </g>
+    <text x="54" y="342" font-size="27">Models  ·  Training data  ·  Benchmarks</text>
+  </g>
+  <g transform="translate(772 40)">
+    <use xlink:href="#court"/>
+    <use xlink:href="#court" x="210"/>
+    <use xlink:href="#court" x="420"/>
+    <g fill="#0d286c">
+      <ellipse cx="96" cy="233" rx="31" ry="5" opacity=".52"/>
+      <ellipse cx="309" cy="233" rx="46" ry="6"/>
+      <ellipse cx="522" cy="233" rx="34" ry="5" opacity=".65"/>
+    </g>
+    <path d="M0 21Q105 20 198 89M210 98Q262 136 309 191Q354 141 408 110M420 103Q518 44 618 49" stroke="#132953" stroke-width="3.5" stroke-dasharray="3 10" stroke-linecap="round" fill="none"/>
+    <use xlink:href="#ball" transform="translate(96 39) rotate(-30) translate(0 5)"/>
+    <use xlink:href="#ball" transform="translate(309 192) rotate(15)"/>
+    <use xlink:href="#ball" transform="translate(522 61) rotate(62)"/>
+    <g font-family="Menlo, Consolas, monospace" font-size="19" font-weight="bold" fill="#101b36">
+      <text y="324">00:00.00</text>
+      <text x="210" y="324">00:00.40</text>
+      <text x="420" y="324">00:00.80</text>
+    </g>
+    <path d="M126 317h69m141 0h69m141 0h69" stroke="#204aca" stroke-width="4"/>
+  </g>
+</svg>

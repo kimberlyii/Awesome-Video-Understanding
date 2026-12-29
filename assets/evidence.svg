@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="462" viewBox="0 0 1200 462" role="img" aria-labelledby="title desc">
+  <title id="title">When does the ball hit the court?</title>
+  <desc id="desc">Uniform sampling skips the bounce at 0.40 seconds. A second pass can inspect the gap. A live model can first see contact at 0.40 seconds, before any later frames are available.</desc>
+  <rect width="1200" height="462" fill="#f8f6ee"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#101b36">
+    <text x="38" y="58" font-size="37" font-weight="bold">When does the ball hit the court?</text>
+    <text x="1160" y="55" text-anchor="end" font-size="20" letter-spacing="2" fill="#204aca" font-weight="bold">TEMPORAL GROUNDING</text>
+    <g transform="translate(420 88)">
+      <path stroke="#bbdaff" stroke-width="76" stroke-dasharray="76 8" d="M0 48H748"/>
+      <path d="M0 86H748" stroke="#204aca" stroke-dasharray="76 8" stroke-width="8"/>
+      <g fill="#ff6028" stroke="#471d19" stroke-width="2.6">
+        <circle cx="38" cy="26" r="12"/><circle cx="122" cy="31" r="12"/>
+        <circle cx="206" cy="40" r="12"/><circle cx="290" cy="53" r="12"/>
+        <circle cx="374" cy="69" r="12"/><circle cx="458" cy="55" r="12"/>
+        <circle cx="542" cy="45" r="12"/><circle cx="626" cy="38" r="12"/>
+        <circle cx="710" cy="35" r="12"/>
+      </g>
+      <g text-anchor="middle" font-size="21">
+        <text x="38" y="119">0.00 s</text><text x="206" y="119">0.20 s</text>
+        <text x="374" y="119" font-weight="bold">0.40 s</text>
+        <text x="542" y="119">0.60 s</text><text x="710" y="119">0.80 s</text>
+      </g>
+      <path d="M38 172H710M38 242H710M38 312H374" stroke="#adb9d1" stroke-width="4"/>
+      <path d="M374 312H710" stroke="#adb9d1" stroke-width="4" stroke-dasharray="7 7"/>
+      <g fill="#204aca">
+        <circle cx="38" cy="172" r="11"/><circle cx="290" cy="172" r="11"/><circle cx="542" cy="172" r="11"/>
+        <circle cx="290" cy="242" r="11"/><circle cx="542" cy="242" r="11"/>
+        <circle cx="38" cy="312" r="11"/><circle cx="122" cy="312" r="11"/><circle cx="206" cy="312" r="11"/><circle cx="290" cy="312" r="11"/>
+      </g>
+      <rect x="268" y="218" width="296" height="48" rx="24" stroke="#204aca" fill="none" stroke-width="2.5"/>
+      <circle cx="458" cy="242" r="9" fill="#f8f6ee" stroke="#204aca" stroke-width="4"/>
+      <path d="M374 135V340" stroke="#eb581a" stroke-width="2.5" stroke-dasharray="6 6"/>
+      <g fill="#ff6028" stroke="#471d19" stroke-width="2.6">
+        <circle cx="374" cy="242" r="13"/><circle cx="374" cy="312" r="13"/>
+      </g>
+      <text x="534" y="301" font-size="20" fill="#576783">Future frames</text>
+    </g>
+    <g font-weight="bold" font-size="26">
+      <text x="38" y="128">Source clip</text>
+      <text x="38" y="253">Uniform sampling</text>
+      <text x="38" y="323">Targeted search</text>
+      <text x="38" y="393">Live stream</text>
+    </g>
+    <g fill="#44516a" font-size="21">
+      <text x="38" y="159">One frame every 0.10 s</text>
+      <text x="38" y="281">Every third frame misses contact.</text>
+      <text x="38" y="351">Revisit the gap from 0.30 to 0.60 s.</text>
+      <text x="38" y="421">Use only what has arrived so far.</text>
+    </g>
+  </g>
+</svg>

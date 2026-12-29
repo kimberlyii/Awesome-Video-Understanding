@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If this curated repository helps your research, please cite the accompanying survey once its DOI is available."
+message: "Please cite the accompanying survey in Machine Intelligence Research (DOI 10.1007/s11633-026-1689-y)."
 title: "Awesome Video Understanding"
 type: dataset
 authors:

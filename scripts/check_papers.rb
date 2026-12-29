@@ -15,4 +15,8 @@ counts = titles.each_with_object(Hash.new(0)) { |title, memo| memo[title] += 1 }
 duplicates = counts.select { |_title, count| count > 1 }.keys
 abort "Duplicate paper titles: #{duplicates.join(', ')}" unless duplicates.empty?
 
-puts "Paper index OK: #{rows.length} unique papers, newest first."
+ids = rows.map { |row| row[%r{arxiv\.org/abs/(\d{4}\.\d+)}, 1] }.compact
+repeated_ids = ids.group_by(&:itself).select { |_, occurrences| occurrences.size > 1 }.keys
+abort "Duplicate arXiv IDs: #{repeated_ids.join(', ')}" unless repeated_ids.empty?
+
+puts "Paper index OK: #{rows.length} entries, newest first, no duplicate titles or arXiv IDs."
