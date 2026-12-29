@@ -200,6 +200,7 @@ In [Figure 4](assets/fig4-alignment.pdf), PPO uses a value model to estimate adv
 - **StreamingBench** — Measures perception, memory, and reasoning over streaming video. [📄](https://arxiv.org/abs/2411.03628) [💻](https://github.com/THUNLP-MT/StreamingBench)
 - **OVO-Bench** — Tests recall, current perception and the ability to respond as events unfold. [📄](https://arxiv.org/abs/2501.05510) [💻](https://github.com/JoeLeelyf/OVO-Bench)
 - **MotionBench** — Tests fine-grained motion perception. [📄](https://arxiv.org/abs/2501.02955)
+- **IVG-Bench** — Evaluates visual assistants through closed-loop, multi-turn interaction with simulated human users in cooking, household, and mobile-UI environments. [📄](https://arxiv.org/abs/2611.08286) [💻](https://github.com/SalesforceAIResearch/Interactive-Visual-Gym)
 
 ## 🔭 Challenges and frontiers
 
