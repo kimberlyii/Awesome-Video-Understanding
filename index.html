@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explore video language models, temporal reasoning, training data and benchmarks in the paper collection curated by Yiming Zhong and colleagues.">
+  <title>Awesome Video Understanding</title>
+  <link rel="stylesheet" href="site/style.css">
+  <script src="site/papers.js" defer></script>
+  <script src="site/app.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="#papers" aria-label="Awesome Video Understanding">
+      <svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true">
+        <defs><linearGradient id="ink" x2="1" y2="1"><stop stop-color="#c56aff"/><stop offset=".5" stop-color="#586aff"/><stop offset="1" stop-color="#19e9ff"/></linearGradient></defs>
+        <path d="M8 6L30 18 8 31Z" fill="none" stroke="url(#ink)" stroke-width="7" stroke-linejoin="round"/>
+      </svg>Awesome <b>VU</b>
+    </a>
+    <nav>
+      <a data-t="Papers|论文" href="#papers"></a>
+      <a data-t="Timeline|时间线" href="#timeline"></a>
+      <a data-t="Figures|原图" href="#figures"></a>
+      <a data-t="Survey|综述" href="#survey"></a>
+    </nav>
+    <div class="links">
+      <button id="language" type="button">中文</button>
+      <a class="git" href="https://github.com/kimberlyii/Awesome-Video-Understanding" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div class="kicker"><i></i><span id="stats"></span></div>
+      <h1>Video <span>Understanding</span></h1>
+      <p data-t="A research collection on multimodal large language models for video.|多模态大语言模型视频理解研究集"></p>
+    </div>
+    <div class="strip" role="img" aria-label="Video frames from the original Awesome Video Understanding cover"></div>
+  </div>
+  <div class="wrap content">
+    <section id="papers">
+      <div class="sectionHead">
+        <h2 data-t="Paper library|论文库"></h2>
+        <div class="options">
+          <label><input id="code" type="checkbox"> <span data-t="With code|有代码"></span></label>
+          <select id="sort" aria-label="Sort results">
+            <option value="new" data-t="Newest first|最新优先"></option>
+            <option value="old" data-t="Oldest first|最早优先"></option>
+          </select>
+        </div>
+      </div>
+      <div class="searchRow">
+        <label class="search">
+          <svg viewBox="0 0 24 24" width="22" aria-hidden="true"><circle cx="10" cy="10" r="7.3"/><path d="M16 16l6 6"/></svg>
+          <input type="search" id="query" autocomplete="off" spellcheck="false" aria-label="Search papers">
+          <kbd>/</kbd>
+        </label>
+        <select id="year" aria-label="Publication year"></select>
+      </div>
+      <div id="tags" role="group" aria-label="Research topics"></div>
+      <div class="meta"><span id="count" role="status"></span><button id="reset" type="button" data-t="Clear filters|清除筛选"></button></div>
+      <div id="results"></div>
+      <div id="pager"></div>
+    </section>
+    <section hidden id="timeline">
+      <h2 data-t="Research timeline|研究时间线"></h2>
+      <p class="intro" data-t="Choose a year to see selected milestones. Bar heights show the number of papers in this collection.|选择年份查看代表性工作。柱高表示本库各年收录的论文数量。"></p>
+      <div id="years"></div>
+      <div id="milestone" aria-live="polite"></div>
+    </section>
+    <section hidden id="figures">
+      <h2 data-t="Survey figures|综述原图"></h2>
+      <p class="intro" data-t="Open a figure at full resolution or download the original PDF.|点击查看 600 DPI 原图，或下载单张 PDF。"></p>
+      <div id="gallery"></div>
+    </section>
+    <section hidden id="survey">
+      <div class="kicker">Machine Intelligence Research</div>
+      <h2>Video Understanding in the Era of Multimodal Large Language Models</h2>
+      <p>Yiming Zhong · Chang Nie · Yan Yang · Xiaoyu Liu · Caifeng Shan</p>
+      <p class="intro" data-t="Our survey compares more than 100 methods by how they encode frames, align visual and textual features, and select a language backbone. It also covers training strategies, evaluation and challenges in temporal reasoning.|综述从帧编码、多模态对齐和语言模型选择三个角度比较了 100 多种方法，梳理训练策略、评测方式与时序推理面临的挑战。"></p>
+      <p>DOI &nbsp; <code>10.1007/s11633-026-1689-y</code></p>
+      <div class="sectionHead"><h3 data-t="Citation|引用"></h3><button id="copy" type="button" data-t="Copy BibTeX|复制 BibTeX"></button></div>
+      <pre id="citation">@article{zhongVideoUnderstanding,
+  title = {Video Understanding in the Era of Multimodal Large Language Models},
+  author = {Zhong, Yiming and Nie, Chang and Yang, Yan and Liu, Xiaoyu and Shan, Caifeng},
+  journal = {Machine Intelligence Research},
+  doi = {10.1007/s11633-026-1689-y}
+}</pre>
+      <a class="cta" href="#figures" data-t="Explore the figures →|浏览论文原图 →"></a>
+    </section>
+  </div>
+  <noscript><a href="https://github.com/kimberlyii/Awesome-Video-Understanding/blob/main/PAPERS.md">Read the paper index on GitHub</a></noscript>
+</main>
+<footer class="wrap">
+  <a id="guide" data-t="Research guide ↗|阅读导览 ↗"></a>
+  <a href="https://github.com/kimberlyii/Awesome-Video-Understanding/issues/new?template=add-resource.yml" data-t="Suggest a paper ↗|推荐论文 ↗"></a>
+  <a href="#papers" id="top" data-t="Back to top ↑|返回顶部 ↑"></a>
+</footer>
+</body>
+</html>

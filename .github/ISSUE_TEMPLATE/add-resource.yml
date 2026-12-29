@@ -26,6 +26,7 @@ body:
       options:
         - Basic encoding
         - Long-context encoding
+        - Retrieval and video agents
         - Streaming encoding
         - Multimodal alignment
         - Training resources
