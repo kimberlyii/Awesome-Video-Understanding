@@ -3,8 +3,8 @@
   <br><br>
   <p>
     <a href="https://awesome.re"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-    <a href="PAPERS.md"><img src="https://img.shields.io/badge/papers-119-5555cc?style=flat-square" alt="119 papers"></a>
-    <a href="PAPERS.md#2026"><img src="https://img.shields.io/badge/updated-2026--12-087ea4?style=flat-square" alt="Updated December 2026"></a>
+    <a href="PAPERS.md"><img src="https://img.shields.io/badge/papers-120-5555cc?style=flat-square" alt="120 papers"></a>
+    <a href="PAPERS.md#2026"><img src="https://img.shields.io/badge/updated-2027--01-087ea4?style=flat-square" alt="Updated January 2027"></a>
   </p>
   <p><a href="https://kimberlyii.github.io/Awesome-Video-Understanding/?lang=zh"><strong>在线检索 ↗</strong></a> · <a href="#快速导航"><strong>导读</strong></a> · <a href="PAPERS.md"><strong>论文</strong></a> · <a href="#综述原图"><strong>原图</strong></a> · <a href="#如何选择评测基准"><strong>评测</strong></a> · <a href="README.md"><strong>English</strong></a></p>
 </div>
