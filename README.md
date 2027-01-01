@@ -3,8 +3,8 @@
   <br><br>
   <p>
     <a href="https://awesome.re"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-    <a href="PAPERS.md"><img src="https://img.shields.io/badge/papers-119-5555cc?style=flat-square" alt="119 papers"></a>
-    <a href="PAPERS.md#2026"><img src="https://img.shields.io/badge/updated-2026--12-087ea4?style=flat-square" alt="Updated December 2026"></a>
+    <a href="PAPERS.md"><img src="https://img.shields.io/badge/papers-120-5555cc?style=flat-square" alt="120 papers"></a>
+    <a href="PAPERS.md#2026"><img src="https://img.shields.io/badge/updated-2027--01-087ea4?style=flat-square" alt="Updated January 2027"></a>
   </p>
   <p><a href="https://kimberlyii.github.io/Awesome-Video-Understanding/"><strong>Search library ↗</strong></a> · <a href="PAPERS.md"><strong>Papers</strong></a> · <a href="#-survey"><strong>Figures</strong></a> · <a href="#-video-llms"><strong>Models</strong></a> · <a href="#-training-resources"><strong>Training</strong></a> · <a href="#-evaluation"><strong>Benchmarks</strong></a> · <a href="CONTRIBUTING.md"><strong>Contribute</strong></a> · <a href="README_zh-CN.md"><strong>简体中文</strong></a></p>
 </div>
